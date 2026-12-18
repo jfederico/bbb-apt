@@ -22,10 +22,10 @@ Maintainer: Jesus Federico <jfederico@gmail.com>
 Installed-Size: 4376
 Depends: nginx
 Filename: pool/noble-40-clients/bbb-client-meet_0.1.0_all.deb
-Size: 890498
-MD5sum: 1bba0aa80ba33cb4b2aa8f0a96ecb6dc
-SHA1: 0d794a81aeef7ed088480ad6f17eda84438394b3
-SHA256: ac9b91c4cc622172f8d5e08fa94472eed49f669584bc58a21568e62fb4495a29
+Size: 890044
+MD5sum: 45654e136db0e6e60cb950adda1960a3
+SHA1: 5ad2194b4186c8fba95771f759780708b4182efc
+SHA256: 48847a21f8b9193a523d0d7c7136d0ff1d7c869b449c7b0a581ae9e4fc7b2942
 Homepage: https://github.com/jfederico/bbb-client-meet
 Description: BigBlueButton Meet client
  A lightweight BigBlueButton 4.0 client built on the client contract.
