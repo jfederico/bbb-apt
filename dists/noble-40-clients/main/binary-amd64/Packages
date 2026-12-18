@@ -1,0 +1,33 @@
+Package: bbb-client-adapter
+Version: 0.1.0
+Architecture: all
+Maintainer: Jesus Federico <jfederico@gmail.com>
+Installed-Size: 4084
+Depends: nodejs (>= 22), nginx
+Suggests: bbb-client-meet
+Filename: pool/noble-40-clients/bbb-client-adapter_0.1.0_all.deb
+Size: 307364
+MD5sum: 9725b24a89095ef2a5d0ffc343a09ae6
+SHA1: 5728ed51f105c7cd63237030f0579b51696695c4
+SHA256: ac46332de2ea9cd6532939eb3709d3b7e88595d764b281ec418faf1bf7ce5d27
+Homepage: https://github.com/jfederico/bbb-client-adapter
+Description: BigBlueButton client contract adapter
+ A gateway that implements the BigBlueButton client contract in front of
+ an unmodified BBB 4.0 server, allowing alternative clients to connect.
+
+Package: bbb-client-meet
+Version: 0.1.0
+Architecture: all
+Maintainer: Jesus Federico <jfederico@gmail.com>
+Installed-Size: 4376
+Depends: nginx
+Filename: pool/noble-40-clients/bbb-client-meet_0.1.0_all.deb
+Size: 890498
+MD5sum: 1bba0aa80ba33cb4b2aa8f0a96ecb6dc
+SHA1: 0d794a81aeef7ed088480ad6f17eda84438394b3
+SHA256: ac9b91c4cc622172f8d5e08fa94472eed49f669584bc58a21568e62fb4495a29
+Homepage: https://github.com/jfederico/bbb-client-meet
+Description: BigBlueButton Meet client
+ A lightweight BigBlueButton 4.0 client built on the client contract.
+ Served at /meet/ on the BigBlueButton host via nginx.
+
