@@ -2,14 +2,14 @@ Package: bbb-client-adapter
 Version: 0.1.0
 Architecture: all
 Maintainer: Jesus Federico <jfederico@gmail.com>
-Installed-Size: 4092
+Installed-Size: 4104
 Depends: nodejs (>= 22), nginx
 Suggests: bbb-client-meet
 Filename: pool/noble-40-clients/bbb-client-adapter_0.1.0_all.deb
-Size: 307486
-MD5sum: 3e78cbddfa7b2b3447d7cd8b1b325223
-SHA1: 5c5e7209bb9e38fc7481cb34719f822b3f43edac
-SHA256: 96703d70484a8fcb1f0b4a918b0826ff2d75c9983abd204edbba55f391558f55
+Size: 308866
+MD5sum: 2bb1026e5373c780a9a9b34986d84aa8
+SHA1: 2c5c0494a83624fc9e0b5d34cb29622d893210dc
+SHA256: 5bf04390f2affa79fb2d98486e50bac428d0de5fe0ec7a4524c1658e1a9eff38
 Homepage: https://github.com/jfederico/bbb-client-adapter
 Description: BigBlueButton client contract adapter
  A gateway that implements the BigBlueButton client contract in front of
