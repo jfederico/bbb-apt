@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: bbb-apt
+Label: BigBlueButton Client Packages
+Suite: noble-40-clients
+Codename: noble-40-clients
+Architectures: amd64 all
+Components: main
+Date: Fri, 18 Dec 2026 18:43:59 +0000
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 1479359b199f88f912ebe8ea96a1b851               20 main/binary-amd64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ 9b0c7cb371670740bf04ac53f0e53f6cf9e3730d8c02e79c4b84af95764f9047               20 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEEsptjfHvRrpwd3XeARdDToxe3vYFAmslfu8ACgkQARdDToxe
+3vZCPg/9FCqf+dny/0ndrJNK7JUK26KnanC9IP2RfXztoS1VOpldN94QvQc8uy3b
+NChHiBIQq2OIkqKUcxD1vR6zztXzX8fKo6Cy42QNAt5s9IDe50+LGMHFHyISblFn
+gP7iJDtWsfBdzRKmrU3qyKGmYixsOAlcq2SjfsZFqon0BZXSDxv0XIDrd8du3Vux
+pXE+PezOmM2MhrAcHcJR2UsWQb4ijZOZFGD32PJDbZjm22zlKKBNTW3t0Wf83DU2
+UCND5n2IqAdkH/QGbBXN53W/WqgL7VRBbaTYDaBn574bDBSSN8nQadBxmQpWm7Eq
+5/FJOFCmG4y6eqgQp0KYkKr/J6s81sBqggwSmhyJ1sKPs6poDOoMAly+bgC0rB3l
+YmOuv+J9n9mDNsva7eWaHTU6Q5WyqNEax9KisH9TaAd1JBPteKzSShsO1IXL6dEJ
+lt5bQRT4M+Q80w6PpCNzANcLyNf3g119Q1CTBcD1aBQnVLzm1xkNKTPBXyoNZdCH
+tLkC67jOmKHeDrbVgxBtbTR5TSLwQQOdq2XjpbnGfnw06CP4vkqmCT2onbgB2Lvk
+KvowBx4gPrMlBO7WA8wki/6RN2PvWWIZVcEjPia9+HbTAEmYFPyFrzs5lZs3DpsY
+P3Jn81ScY2Y+h29EfVVqvMUXJGNkrKCGiVD3K3OsariRUU+p8aI=
+=3v5Y
+-----END PGP SIGNATURE-----
