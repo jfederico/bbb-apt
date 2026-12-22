@@ -16,16 +16,16 @@ Description: BigBlueButton client contract adapter
  an unmodified BBB 4.0 server, allowing alternative clients to connect.
 
 Package: bbb-client-meet
-Version: 0.1.1~dev202612221411.646534f
+Version: 0.1.1~dev202612222036.e3791a1
 Architecture: all
 Maintainer: Jesus Federico <jfederico@gmail.com>
-Installed-Size: 4376
+Installed-Size: 4404
 Depends: nginx
-Filename: pool/noble-40-clients/bbb-client-meet_0.1.1~dev202612221411.646534f_all.deb
-Size: 889742
-MD5sum: b892db55ad438ac89fa26cdeee7a42c4
-SHA1: c500c663128404bf12c675f4ff5229779df52382
-SHA256: 090c47ba7db3e7f6eaf128d3a9cbf31014cd91e3367ef2e3642ed4751d2ec93a
+Filename: pool/noble-40-clients/bbb-client-meet_0.1.1~dev202612222036.e3791a1_all.deb
+Size: 896240
+MD5sum: 00f0b3a84d6d0eee8ed7472a0a7bcfa3
+SHA1: ae9a976df0de939a8fdc0b50c19da0f86d338fbe
+SHA256: 70f9a429c87f24fcb0844987f3150fae6e27a0a06fc93022be515c84e2bea309
 Homepage: https://github.com/jfederico/bbb-client-meet
 Description: BigBlueButton Meet client
  A lightweight BigBlueButton 4.0 client built on the client contract.
